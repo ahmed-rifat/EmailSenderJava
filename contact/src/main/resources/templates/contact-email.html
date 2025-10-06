@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us Message</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .header {
+            background-color: #00bcd4; /* cyan */
+            color: #ffffff;
+            padding: 5px;
+            text-align: center;
+        }
+        .content {
+            padding: 20px;
+            color: #333333;
+        }
+        .content h2 {
+            color: #00bcd4;
+        }
+        .footer {
+            background-color: #f1f1f1;
+            color: #777777;
+            padding: 15px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .info {
+            margin-bottom: 15px;
+        }
+        .info strong {
+            display: inline-block;
+            width: 80px;
+        }
+        a {
+            color: #00bcd4;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>New Message From {{name}}</h1>
+    </div>
+    <div class="content">
+        <div class="info"><strong>Name:</strong> {{name}}</div>
+        <div class="info"><strong>Email:</strong> {{email}}</div>
+        <div class="info"><strong>Phone No:</strong> {{phoneNo}}</div>
+        <div class="info"><strong>Subject:</strong> {{subject}}</div>
+        <div class="info"><strong>Message:</strong> <span>{{message}}</span></div>
+    </div>
+    <div class="footer">
+        &copy; 2025 Agri Business. All rights reserved.
+    </div>
+</div>
+</body>
+</html>
